@@ -1,6 +1,7 @@
 # Queue — RoadRunner integration
 
-Spiral has full integration with [RoadRunner jobs](https://docs.roadrunner.dev/docs/queues-and-jobs/overview-queues) plugin, which provides 
+Spiral has full integration with the [jobs plugin](https://docs.roadrunner.dev/docs/queues-and-jobs/overview-queues) of
+[RoadRunner, the PHP application server](https://roadrunner.dev), which provides 
 a unified queueing API for a variety of queue brokers such as:
 
 - [Kafka](https://docs.roadrunner.dev/docs/queues-and-jobs/kafka),

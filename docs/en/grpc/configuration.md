@@ -114,8 +114,8 @@ sudo pecl install protobuf-3.10.0
 
 ## Package Installation
 
-The `spiral/roadrunner-bridge` package allows you to use RoadRunner
-[gRPC plugin](https://docs.roadrunner.dev/docs/grpc/grpc) with Spiral. This package provides tools to generate proto 
+The `spiral/roadrunner-bridge` package allows you to use the
+[gRPC plugin](https://docs.roadrunner.dev/docs/grpc/grpc) of the [RoadRunner application server](https://roadrunner.dev) with Spiral. This package provides tools to generate proto 
 files, client code, and a bootloader for your application.
 
 At first, you need to install the [spiral/roadrunner-bridge](../start/server.md#roadrunner-bridge) package.

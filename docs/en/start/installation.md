@@ -27,7 +27,7 @@ time and effort in setting up their development environment and getting their pr
 
 Make sure that your server is configured with the following PHP version and extensions:
 
-* PHP 8.1+, 64bit
+* PHP 8.2+, 64bit
 * *mb-string* extension (spiral is UTF-8 centric framework)
 * *socket* extension
 * *curl* extension
