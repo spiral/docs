@@ -88,10 +88,15 @@ channel for support from the framework maintainers and community members.
 
 ## Issues
 
-If you come across any issues or security vulnerabilities while using Spiral, please report them. The
-maintainers take these matters very seriously and will do their best to address them as soon as possible. You can report
-issues or vulnerabilities by opening an [issue](https://github.com/spiral/framework/issues) in `spiral/framework`
-GitHub repository.
+If you come across any issues while using Spiral, please report them. The maintainers take these matters very seriously
+and will do their best to address them as soon as possible. You can report issues by opening an
+[issue](https://github.com/spiral/framework/issues) in `spiral/framework` GitHub repository.
+
+> **Warning**
+> Do not report security vulnerabilities in public issues. Report them privately through the **Security** tab of the
+> affected repository: click **Report a vulnerability**, for example
+> [in spiral/framework](https://github.com/spiral/framework/security/advisories/new). The report is visible only to the
+> maintainers until an advisory is published.
 
 ## Commercial Support
 

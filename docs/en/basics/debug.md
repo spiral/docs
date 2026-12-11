@@ -168,7 +168,7 @@ this information in a readable and navigable way.
 
 ## Advanced Debugging with Buggregator
 
-[Buggregator](https://github.com/buggregator/spiral-app) is a powerful, dockerized web application and server designed
+[Buggregator](https://buggregator.dev) ([source on GitHub](https://github.com/buggregator/server)) is a powerful, dockerized web application and server designed
 to significantly enhance your debugging experience in PHP development. It listens on both TCP and HTTP ports, allowing
 it to handle a variety of incoming requests, including variable dumps, exceptions, application logs, SMTP mails, and
 more.

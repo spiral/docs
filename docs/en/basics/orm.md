@@ -290,7 +290,7 @@ return [
 
 ## Cycle ORM
 
-CycleORM is a powerful and flexible Object-Relational Mapping (ORM) tool for PHP that allows developers to interact with
+[Cycle ORM](https://cycle-orm.dev) is a powerful and flexible Object-Relational Mapping (ORM) tool for PHP that allows developers to interact with
 databases in an object-oriented way. It provides a range of features that make it easy to work with data including a
 flexible configuration options, a powerful query builder and support for dynamic mapping of schemas.
 
